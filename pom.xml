@@ -44,7 +44,7 @@
         <maven.source.plugin.version>3.4.0</maven.source.plugin.version>
         <maven.checkstyle.version>3.6.0</maven.checkstyle.version>
         <maven.jacoco.version>0.8.16</maven.jacoco.version>
-        <maven.flatten.version>1.8.0</maven.flatten.version>
+        <maven.flatten.version>1.10.1</maven.flatten.version>
         <maven.cyclondx.version>2.9.3</maven.cyclondx.version>
 
         <enforced.jdk.version>[25,26)</enforced.jdk.version>
